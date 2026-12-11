@@ -1,6 +1,6 @@
 import os
 
-LINE = '4 stars: He calls 6 a.m. too early for my breakfast, then drops toast crumbs in my bowl like garnish; still, he pre-warms my sofa dent and apologizes to my paw, so I renew the lease nightly.'
+LINE = "4 stars: Breakfast is 'too early' at 6 a.m., yet toast crumbs land in my bowl like garnish; still, he pre-warms my sofa dent and apologizes to my paw, so I renew the lease nightly."
 
 
 def main() -> None:
